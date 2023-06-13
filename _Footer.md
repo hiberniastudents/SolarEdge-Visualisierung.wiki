@@ -1,0 +1,1 @@
+Dieses Wiki wird von @hiberniastudents verwaltet und aktualisiert. Bei Unstimmigkeiten oder Fehlern öffen sie bitte einen Issue.
